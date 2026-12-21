@@ -91,16 +91,5 @@ Backend will be available at `http://localhost:8000` and API docs at `http://loc
 
 ---
 
-## 🔹 Contributing
-
-This repository is in a completed state. Contributions, bug reports, and small improvements are welcome — open a PR or issue.
-
----
-
-## 🔹 License
-
-MIT License
-
----
 
 
