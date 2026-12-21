@@ -103,7 +103,4 @@ MIT License
 
 ---
 
-If you'd like, I can also:
 
-- add a `RELEASE.md` or changelog entry summarizing the final features
-- create a small `deploy` guide or Docker Compose setup
